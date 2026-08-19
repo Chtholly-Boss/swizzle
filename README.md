@@ -1,3 +1,5 @@
+
+
 # swizzle
 
 本仓库为 Swizzle 实验仓库，从 Tensor Core 的 MMA 相关指令出发探索了如何利用 Swizzle 高效地进行 Tensor Core 矩阵乘法。
@@ -24,7 +26,7 @@
 - `main.cu`: 测试驱动文件
 
 ## 使用说明
-拉取本仓库后可直接运行如下命令运行：
+拉取本仓库后可直接运行如下命令：
 ```sh
 mkdir build && cd build
 cmake ..
